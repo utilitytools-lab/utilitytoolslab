@@ -2,7 +2,7 @@
 
 A categorized directory of free, browser-based tools from [Utility Tools Lab](https://www.utilitytoolslab.com/).
 
-**Live page:** https://YOUR-USERNAME.github.io/YOUR-REPO/
+**Live page:** [https://YOUR-USERNAME.github.io/YOUR-REPO/](https://utilitytools-lab.github.io/utilitytoolslab/)
 **Main website:** https://www.utilitytoolslab.com/
 
 ## About
